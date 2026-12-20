@@ -1,12 +1,12 @@
 <div align="center">
 
-![Intro](./assets/hero.svg?v=4)
+![Intro](./assets/hero.svg?v=5)
 
-![About](./assets/about-life.svg?v=4)
+![About](./assets/about-life.svg?v=5)
 
-![Stack](./assets/stack.svg?v=4)
+![Stack](./assets/stack.svg?v=5)
 
-![ID](./assets/id-dashboard.svg?v=4)
+![ID](./assets/id-dashboard.svg?v=5)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 <div align="center">
 
-![Connect](./assets/connect.svg?v=4)
+![Connect](./assets/connect.svg?v=5)
 
 **[LinkedIn](https://www.linkedin.com/in/sanchit-garg-73a16b186/)** &nbsp;/&nbsp; **[GitHub](https://github.com/sanchitgarg23)**
 
